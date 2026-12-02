@@ -1,0 +1,88 @@
+===============================================================================================
+UNIVERSIDADE ESTADUAL DE LONDRINA - 2COP015: INTELIGENCIA ARTIFICIAL
+TRABALHO I: OTIMIZACAO DE QUITACAO DE MULTIPLAS DIVIDAS (UCS vs. A*)
+===============================================================================================
+
+###############################################################################################
+Caso 1: Moderado (2 Dividas) | Orcamento Mensal: R$ 600 | Passo: R$ 100
+  - Cartao de Credito: Saldo = R$ 600, Juros = 15.0% a.m., Minimo = R$ 150, Multa = R$ 50
+  - Emprestimo Pessoal: Saldo = R$ 800, Juros = 5.0% a.m., Minimo = R$ 200, Multa = R$ 40
+
+  [Custo Uniforme / UCS (Busca Cega)]
+    Custo Otimo: R$ 73 | Meses: 3 | Nos Expandidos: 5 | Nos Gerados: 17 | Fronteira Max.: 13
+    Tempo: 2.05 ms | Pico de Memoria: 16.16 KB
+
+  [A* (Busca Informada)]
+    Custo Otimo: R$ 73 | Meses: 3 | Nos Expandidos: 4 | Nos Gerados: 13 | Fronteira Max.: 10
+    Tempo: 1.44 ms | Pico de Memoria: 7.76 KB
+
+  Plano Otimo de Quitacao (3 meses | Custo Total Juros+Multas: R$ 73.00):
+  Mes | Saldos Iniciais (R$)      | Pagamentos Alocados (R$)  | Juros   | Multas  | Custo Acum.
+  ---------------------------------------------------------------------------------------------
+    1 | [600, 800]                | [400, 200]                | R$   60 | R$    0 | R$     60
+    2 | [230, 630]                | [230, 370]                | R$   13 | R$    0 | R$     73
+    3 | [0, 273]                  | [0, 273]                  | R$    0 | R$    0 | R$     73
+  Fim | [0, 0]                    | Dividas 100% quitadas!
+
+###############################################################################################
+Caso 2: Intermediario (3 Dividas) | Orcamento Mensal: R$ 900 | Passo: R$ 150
+  - Rotativo Cartao: Saldo = R$ 900, Juros = 14.0% a.m., Minimo = R$ 200, Multa = R$ 60
+  - Cheque Especial: Saldo = R$ 1200, Juros = 10.0% a.m., Minimo = R$ 250, Multa = R$ 50
+  - Credito Direto (CDC): Saldo = R$ 1500, Juros = 4.0% a.m., Minimo = R$ 300, Multa = R$ 45
+
+  [Custo Uniforme / UCS (Busca Cega)]
+    Custo Otimo: R$ 455 | Meses: 5 | Nos Expandidos: 136 | Nos Gerados: 1940 | Fronteira Max.: 1796
+    Tempo: 259.78 ms | Pico de Memoria: 1203.09 KB
+
+  [A* (Busca Informada)]
+    Custo Otimo: R$ 455 | Meses: 5 | Nos Expandidos: 12 | Nos Gerados: 221 | Fronteira Max.: 210
+    Tempo: 42.16 ms | Pico de Memoria: 72.25 KB
+
+  Plano Otimo de Quitacao (5 meses | Custo Total Juros+Multas: R$ 455.00):
+  Mes | Saldos Iniciais (R$)      | Pagamentos Alocados (R$)  | Juros   | Multas  | Custo Acum.
+  ---------------------------------------------------------------------------------------------
+    1 | [900, 1200, 1500]         | [600, 300, 0]             | R$  193 | R$   45 | R$    238
+    2 | [343, 990, 1605]          | [300, 300, 300]           | R$  129 | R$    0 | R$    367
+    3 | [50, 759, 1358]           | [50, 450, 400]            | R$   70 | R$    0 | R$    437
+    4 | [0, 340, 997]             | [0, 340, 560]             | R$   18 | R$    0 | R$    455
+    5 | [0, 0, 455]               | [0, 0, 455]               | R$    0 | R$    0 | R$    455
+  Fim | [0, 0, 0]                 | Dividas 100% quitadas!
+
+###############################################################################################
+Caso 3: Complexo (4 Dividas) | Orcamento Mensal: R$ 1200 | Passo: R$ 200
+  - Cartao Loja: Saldo = R$ 800, Juros = 16.0% a.m., Minimo = R$ 200, Multa = R$ 70
+  - Cartao Banco: Saldo = R$ 1400, Juros = 12.0% a.m., Minimo = R$ 250, Multa = R$ 60
+  - Cheque Especial: Saldo = R$ 1800, Juros = 8.0% a.m., Minimo = R$ 300, Multa = R$ 50
+  - Emprestimo Consignado: Saldo = R$ 2000, Juros = 3.0% a.m., Minimo = R$ 350, Multa = R$ 40
+
+  [Custo Uniforme / UCS (Busca Cega)]
+    Custo Otimo: R$ 957 | Meses: 6 | Nos Expandidos: 5122 | Nos Gerados: 235925 | Fronteira Max.: 228298
+    Tempo: 30343.55 ms | Pico de Memoria: 160886.78 KB
+
+  [A* (Busca Informada)]
+    Custo Otimo: R$ 957 | Meses: 6 | Nos Expandidos: 74 | Nos Gerados: 3175 | Fronteira Max.: 3086
+    Tempo: 454.53 ms | Pico de Memoria: 1846.89 KB
+
+  Plano Otimo de Quitacao (6 meses | Custo Total Juros+Multas: R$ 957.00):
+  Mes | Saldos Iniciais (R$)      | Pagamentos Alocados (R$)  | Juros   | Multas  | Custo Acum.
+  ---------------------------------------------------------------------------------------------
+    1 | [800, 1400, 1800, 2000]   | [400, 400, 400, 0]        | R$  356 | R$   40 | R$    396
+    2 | [464, 1120, 1512, 2100]   | [464, 400, 336, 0]        | R$  245 | R$   40 | R$    681
+    3 | [0, 807, 1271, 2203]      | [0, 800, 400, 0]          | R$  138 | R$   40 | R$    859
+    4 | [0, 8, 941, 2310]         | [0, 8, 800, 392]          | R$   70 | R$    0 | R$    929
+    5 | [0, 0, 153, 1976]         | [0, 0, 153, 1047]         | R$   28 | R$    0 | R$    957
+    6 | [0, 0, 0, 957]            | [0, 0, 0, 957]            | R$    0 | R$    0 | R$    957
+  Fim | [0, 0, 0, 0]              | Dividas 100% quitadas!
+
+===============================================================================================
+TABELA COMPARATIVA CONSOLIDADA (PARA RELATORIO)
+===============================================================================================
+Caso       | Estrategia                        | Custo    | Expandidos | Fronteira  | Tempo (ms) | Memoria (KB)
+-----------------------------------------------------------------------------------------------
+Caso 1     | Custo Uniforme / UCS (Busca Cega) | R$ 73    | 5          | 13         | 2.05       | 16.16       
+Caso 1     | A* (Busca Informada)              | R$ 73    | 4          | 10         | 1.44       | 7.76        
+Caso 2     | Custo Uniforme / UCS (Busca Cega) | R$ 455   | 136        | 1796       | 259.78     | 1203.09     
+Caso 2     | A* (Busca Informada)              | R$ 455   | 12         | 210        | 42.16      | 72.25       
+Caso 3     | Custo Uniforme / UCS (Busca Cega) | R$ 957   | 5122       | 228298     | 30343.55   | 160886.78   
+Caso 3     | A* (Busca Informada)              | R$ 957   | 74         | 3086       | 454.53     | 1846.89     
+===============================================================================================

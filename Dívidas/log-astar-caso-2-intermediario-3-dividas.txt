@@ -1,0 +1,466 @@
+2026-11-16 23:15:25,639 | INICIO algoritmo=A* (Busca Informada) estado_inicial=(900, 1200, 1500)
+2026-11-16 23:15:25,639 | Heuristica inicial h=347
+2026-11-16 23:15:25,639 | EXPANSA #1 estado=(900, 1200, 1500) g=0 h=347 f=347 fronteira=0
+2026-11-16 23:15:25,639 | SUCESSORES estado=(900, 1200, 1500) quantidade=28
+2026-11-16 23:15:25,639 | SUCESSOR acao=(0, 0, 900) proximo=(1087, 1370, 624) juros=271 multas=110 custo_passo=381 g=381 h=326 f=707
+2026-11-16 23:15:25,639 | INSERIDO estado=(1087, 1370, 624) fronteira=1
+2026-11-16 23:15:25,639 | SUCESSOR acao=(0, 150, 750) proximo=(1087, 1205, 780) juros=262 multas=110 custo_passo=372 g=372 h=303 f=675
+2026-11-16 23:15:25,639 | INSERIDO estado=(1087, 1205, 780) fronteira=2
+2026-11-16 23:15:25,639 | SUCESSOR acao=(0, 300, 600) proximo=(1087, 990, 936) juros=253 multas=60 custo_passo=313 g=313 h=267 f=580
+2026-11-16 23:15:25,639 | INSERIDO estado=(1087, 990, 936) fronteira=3
+2026-11-16 23:15:25,639 | SUCESSOR acao=(0, 450, 450) proximo=(1087, 825, 1092) juros=244 multas=60 custo_passo=304 g=304 h=245 f=549
+2026-11-16 23:15:25,639 | INSERIDO estado=(1087, 825, 1092) fronteira=4
+2026-11-16 23:15:25,640 | SUCESSOR acao=(0, 600, 300) proximo=(1087, 660, 1248) juros=235 multas=60 custo_passo=295 g=295 h=219 f=514
+2026-11-16 23:15:25,640 | INSERIDO estado=(1087, 660, 1248) fronteira=5
+2026-11-16 23:15:25,640 | SUCESSOR acao=(0, 750, 150) proximo=(1087, 495, 1449) juros=226 multas=105 custo_passo=331 g=331 h=211 f=542
+2026-11-16 23:15:25,640 | INSERIDO estado=(1087, 495, 1449) fronteira=6
+2026-11-16 23:15:25,640 | SUCESSOR acao=(0, 900, 0) proximo=(1087, 330, 1605) juros=217 multas=105 custo_passo=322 g=322 h=200 f=522
+2026-11-16 23:15:25,640 | INSERIDO estado=(1087, 330, 1605) fronteira=7
+2026-11-16 23:15:25,640 | SUCESSOR acao=(150, 0, 750) proximo=(916, 1370, 780) juros=256 multas=110 custo_passo=366 g=366 h=294 f=660
+2026-11-16 23:15:25,640 | INSERIDO estado=(916, 1370, 780) fronteira=8
+2026-11-16 23:15:25,640 | SUCESSOR acao=(150, 150, 600) proximo=(916, 1205, 936) juros=247 multas=110 custo_passo=357 g=357 h=271 f=628
+2026-11-16 23:15:25,640 | INSERIDO estado=(916, 1205, 936) fronteira=9
+2026-11-16 23:15:25,640 | SUCESSOR acao=(150, 300, 450) proximo=(916, 990, 1092) juros=238 multas=60 custo_passo=298 g=298 h=234 f=532
+2026-11-16 23:15:25,640 | INSERIDO estado=(916, 990, 1092) fronteira=10
+2026-11-16 23:15:25,640 | SUCESSOR acao=(150, 450, 300) proximo=(916, 825, 1248) juros=229 multas=60 custo_passo=289 g=289 h=211 f=500
+2026-11-16 23:15:25,640 | INSERIDO estado=(916, 825, 1248) fronteira=11
+2026-11-16 23:15:25,640 | SUCESSOR acao=(150, 600, 150) proximo=(916, 660, 1449) juros=220 multas=105 custo_passo=325 g=325 h=203 f=528
+2026-11-16 23:15:25,640 | INSERIDO estado=(916, 660, 1449) fronteira=12
+2026-11-16 23:15:25,641 | SUCESSOR acao=(150, 750, 0) proximo=(916, 495, 1605) juros=211 multas=105 custo_passo=316 g=316 h=192 f=508
+2026-11-16 23:15:25,641 | INSERIDO estado=(916, 495, 1605) fronteira=13
+2026-11-16 23:15:25,641 | SUCESSOR acao=(300, 0, 600) proximo=(685, 1370, 936) juros=241 multas=50 custo_passo=291 g=291 h=252 f=543
+2026-11-16 23:15:25,641 | INSERIDO estado=(685, 1370, 936) fronteira=14
+2026-11-16 23:15:25,641 | SUCESSOR acao=(300, 150, 450) proximo=(685, 1205, 1092) juros=232 multas=50 custo_passo=282 g=282 h=228 f=510
+2026-11-16 23:15:25,641 | INSERIDO estado=(685, 1205, 1092) fronteira=15
+2026-11-16 23:15:25,641 | SUCESSOR acao=(300, 300, 300) proximo=(685, 990, 1248) juros=223 multas=0 custo_passo=223 g=223 h=196 f=419
+2026-11-16 23:15:25,641 | INSERIDO estado=(685, 990, 1248) fronteira=16
+2026-11-16 23:15:25,641 | SUCESSOR acao=(300, 450, 150) proximo=(685, 825, 1449) juros=214 multas=45 custo_passo=259 g=259 h=189 f=448
+2026-11-16 23:15:25,641 | INSERIDO estado=(685, 825, 1449) fronteira=17
+2026-11-16 23:15:25,641 | SUCESSOR acao=(300, 600, 0) proximo=(685, 660, 1605) juros=205 multas=45 custo_passo=250 g=250 h=178 f=428
+2026-11-16 23:15:25,641 | INSERIDO estado=(685, 660, 1605) fronteira=18
+2026-11-16 23:15:25,641 | SUCESSOR acao=(450, 0, 450) proximo=(514, 1370, 1092) juros=226 multas=50 custo_passo=276 g=276 h=228 f=504
+2026-11-16 23:15:25,641 | INSERIDO estado=(514, 1370, 1092) fronteira=19
+2026-11-16 23:15:25,642 | SUCESSOR acao=(450, 150, 300) proximo=(514, 1205, 1248) juros=217 multas=50 custo_passo=267 g=267 h=204 f=471
+2026-11-16 23:15:25,642 | INSERIDO estado=(514, 1205, 1248) fronteira=20
+2026-11-16 23:15:25,642 | SUCESSOR acao=(450, 300, 150) proximo=(514, 990, 1449) juros=208 multas=45 custo_passo=253 g=253 h=187 f=440
+2026-11-16 23:15:25,642 | INSERIDO estado=(514, 990, 1449) fronteira=21
+2026-11-16 23:15:25,642 | SUCESSOR acao=(450, 450, 0) proximo=(514, 825, 1605) juros=199 multas=45 custo_passo=244 g=244 h=177 f=421
+2026-11-16 23:15:25,642 | INSERIDO estado=(514, 825, 1605) fronteira=22
+2026-11-16 23:15:25,642 | SUCESSOR acao=(600, 0, 300) proximo=(343, 1370, 1248) juros=211 multas=50 custo_passo=261 g=261 h=202 f=463
+2026-11-16 23:15:25,642 | INSERIDO estado=(343, 1370, 1248) fronteira=23
+2026-11-16 23:15:25,642 | SUCESSOR acao=(600, 150, 150) proximo=(343, 1205, 1449) juros=202 multas=95 custo_passo=297 g=297 h=195 f=492
+2026-11-16 23:15:25,642 | INSERIDO estado=(343, 1205, 1449) fronteira=24
+2026-11-16 23:15:25,642 | SUCESSOR acao=(600, 300, 0) proximo=(343, 990, 1605) juros=193 multas=45 custo_passo=238 g=238 h=175 f=413
+2026-11-16 23:15:25,643 | INSERIDO estado=(343, 990, 1605) fronteira=25
+2026-11-16 23:15:25,643 | SUCESSOR acao=(750, 0, 150) proximo=(172, 1370, 1449) juros=196 multas=95 custo_passo=291 g=291 h=195 f=486
+2026-11-16 23:15:25,643 | INSERIDO estado=(172, 1370, 1449) fronteira=26
+2026-11-16 23:15:25,643 | SUCESSOR acao=(750, 150, 0) proximo=(172, 1205, 1605) juros=187 multas=95 custo_passo=282 g=282 h=183 f=465
+2026-11-16 23:15:25,643 | INSERIDO estado=(172, 1205, 1605) fronteira=27
+2026-11-16 23:15:25,643 | SUCESSOR acao=(900, 0, 0) proximo=(0, 1370, 1605) juros=180 multas=95 custo_passo=275 g=275 h=182 f=457
+2026-11-16 23:15:25,643 | INSERIDO estado=(0, 1370, 1605) fronteira=28
+2026-11-16 23:15:25,643 | EXPANSA #2 estado=(343, 990, 1605) g=238 h=175 f=413 fronteira=27
+2026-11-16 23:15:25,643 | SUCESSORES estado=(343, 990, 1605) quantidade=23
+2026-11-16 23:15:25,643 | SUCESSOR acao=(0, 0, 900) proximo=(452, 1139, 734) juros=177 multas=110 custo_passo=287 g=525 h=125 f=650
+2026-11-16 23:15:25,643 | INSERIDO estado=(452, 1139, 734) fronteira=28
+2026-11-16 23:15:25,643 | SUCESSOR acao=(0, 150, 750) proximo=(452, 974, 890) juros=168 multas=110 custo_passo=278 g=516 h=114 f=630
+2026-11-16 23:15:25,644 | INSERIDO estado=(452, 974, 890) fronteira=29
+2026-11-16 23:15:25,644 | SUCESSOR acao=(0, 300, 600) proximo=(452, 759, 1046) juros=159 multas=60 custo_passo=219 g=457 h=96 f=553
+2026-11-16 23:15:25,644 | INSERIDO estado=(452, 759, 1046) fronteira=30
+2026-11-16 23:15:25,644 | SUCESSOR acao=(0, 450, 450) proximo=(452, 594, 1202) juros=150 multas=60 custo_passo=210 g=448 h=85 f=533
+2026-11-16 23:15:25,644 | INSERIDO estado=(452, 594, 1202) fronteira=31
+2026-11-16 23:15:25,644 | SUCESSOR acao=(0, 600, 300) proximo=(452, 429, 1358) juros=141 multas=60 custo_passo=201 g=439 h=74 f=513
+2026-11-16 23:15:25,644 | INSERIDO estado=(452, 429, 1358) fronteira=32
+2026-11-16 23:15:25,644 | SUCESSOR acao=(0, 750, 150) proximo=(452, 264, 1559) juros=132 multas=105 custo_passo=237 g=475 h=77 f=552
+2026-11-16 23:15:25,644 | INSERIDO estado=(452, 264, 1559) fronteira=33
+2026-11-16 23:15:25,644 | SUCESSOR acao=(0, 900, 0) proximo=(452, 99, 1715) juros=123 multas=105 custo_passo=228 g=466 h=76 f=542
+2026-11-16 23:15:25,644 | INSERIDO estado=(452, 99, 1715) fronteira=34
+2026-11-16 23:15:25,645 | SUCESSOR acao=(150, 0, 750) proximo=(281, 1139, 890) juros=162 multas=110 custo_passo=272 g=510 h=112 f=622
+2026-11-16 23:15:25,645 | INSERIDO estado=(281, 1139, 890) fronteira=35
+2026-11-16 23:15:25,645 | SUCESSOR acao=(150, 150, 600) proximo=(281, 974, 1046) juros=153 multas=110 custo_passo=263 g=501 h=102 f=603
+2026-11-16 23:15:25,645 | INSERIDO estado=(281, 974, 1046) fronteira=36
+2026-11-16 23:15:25,645 | SUCESSOR acao=(150, 300, 450) proximo=(281, 759, 1202) juros=144 multas=60 custo_passo=204 g=442 h=84 f=526
+2026-11-16 23:15:25,645 | INSERIDO estado=(281, 759, 1202) fronteira=37
+2026-11-16 23:15:25,645 | SUCESSOR acao=(150, 450, 300) proximo=(281, 594, 1358) juros=135 multas=60 custo_passo=195 g=433 h=74 f=507
+2026-11-16 23:15:25,645 | INSERIDO estado=(281, 594, 1358) fronteira=38
+2026-11-16 23:15:25,645 | SUCESSOR acao=(150, 600, 150) proximo=(281, 429, 1559) juros=126 multas=105 custo_passo=231 g=469 h=76 f=545
+2026-11-16 23:15:25,646 | INSERIDO estado=(281, 429, 1559) fronteira=39
+2026-11-16 23:15:25,646 | SUCESSOR acao=(150, 750, 0) proximo=(281, 264, 1715) juros=117 multas=105 custo_passo=222 g=460 h=76 f=536
+2026-11-16 23:15:25,646 | INSERIDO estado=(281, 264, 1715) fronteira=40
+2026-11-16 23:15:25,646 | SUCESSOR acao=(300, 0, 600) proximo=(50, 1139, 1046) juros=147 multas=50 custo_passo=197 g=435 h=92 f=527
+2026-11-16 23:15:25,646 | INSERIDO estado=(50, 1139, 1046) fronteira=41
+2026-11-16 23:15:25,646 | SUCESSOR acao=(300, 150, 450) proximo=(50, 974, 1202) juros=138 multas=50 custo_passo=188 g=426 h=82 f=508
+2026-11-16 23:15:25,646 | INSERIDO estado=(50, 974, 1202) fronteira=42
+2026-11-16 23:15:25,646 | SUCESSOR acao=(300, 300, 300) proximo=(50, 759, 1358) juros=129 multas=0 custo_passo=129 g=367 h=68 f=435
+2026-11-16 23:15:25,646 | INSERIDO estado=(50, 759, 1358) fronteira=43
+2026-11-16 23:15:25,647 | SUCESSOR acao=(300, 450, 150) proximo=(50, 594, 1559) juros=120 multas=45 custo_passo=165 g=403 h=72 f=475
+2026-11-16 23:15:25,647 | INSERIDO estado=(50, 594, 1559) fronteira=44
+2026-11-16 23:15:25,647 | SUCESSOR acao=(300, 600, 0) proximo=(50, 429, 1715) juros=111 multas=45 custo_passo=156 g=394 h=70 f=464
+2026-11-16 23:15:25,647 | INSERIDO estado=(50, 429, 1715) fronteira=45
+2026-11-16 23:15:25,647 | SUCESSOR acao=(343, 0, 557) proximo=(0, 1139, 1090) juros=141 multas=50 custo_passo=191 g=429 h=88 f=517
+2026-11-16 23:15:25,647 | INSERIDO estado=(0, 1139, 1090) fronteira=46
+2026-11-16 23:15:25,647 | SUCESSOR acao=(343, 150, 407) proximo=(0, 974, 1246) juros=132 multas=50 custo_passo=182 g=420 h=78 f=498
+2026-11-16 23:15:25,647 | INSERIDO estado=(0, 974, 1246) fronteira=47
+2026-11-16 23:15:25,647 | SUCESSOR acao=(343, 300, 257) proximo=(0, 759, 1447) juros=123 multas=45 custo_passo=168 g=406 h=72 f=478
+2026-11-16 23:15:25,647 | INSERIDO estado=(0, 759, 1447) fronteira=48
+2026-11-16 23:15:25,648 | SUCESSOR acao=(343, 450, 107) proximo=(0, 594, 1603) juros=114 multas=45 custo_passo=159 g=397 h=70 f=467
+2026-11-16 23:15:25,648 | INSERIDO estado=(0, 594, 1603) fronteira=49
+2026-11-16 23:15:25,648 | SUCESSOR acao=(343, 557, 0) proximo=(0, 477, 1715) juros=109 multas=45 custo_passo=154 g=392 h=70 f=462
+2026-11-16 23:15:25,648 | INSERIDO estado=(0, 477, 1715) fronteira=50
+2026-11-16 23:15:25,648 | EXPANSA #3 estado=(685, 990, 1248) g=223 h=196 f=419 fronteira=49
+2026-11-16 23:15:25,648 | SUCESSORES estado=(685, 990, 1248) quantidade=28
+2026-11-16 23:15:25,648 | SUCESSOR acao=(0, 0, 900) proximo=(841, 1139, 362) juros=209 multas=110 custo_passo=319 g=542 h=168 f=710
+2026-11-16 23:15:25,648 | INSERIDO estado=(841, 1139, 362) fronteira=50
+2026-11-16 23:15:25,649 | SUCESSOR acao=(0, 150, 750) proximo=(841, 974, 518) juros=200 multas=110 custo_passo=310 g=533 h=146 f=679
+2026-11-16 23:15:25,649 | INSERIDO estado=(841, 974, 518) fronteira=51
+2026-11-16 23:15:25,649 | SUCESSOR acao=(0, 300, 600) proximo=(841, 759, 674) juros=191 multas=60 custo_passo=251 g=474 h=120 f=594
+2026-11-16 23:15:25,649 | INSERIDO estado=(841, 759, 674) fronteira=52
+2026-11-16 23:15:25,649 | SUCESSOR acao=(0, 450, 450) proximo=(841, 594, 830) juros=182 multas=60 custo_passo=242 g=465 h=111 f=576
+2026-11-16 23:15:25,649 | INSERIDO estado=(841, 594, 830) fronteira=53
+2026-11-16 23:15:25,649 | SUCESSOR acao=(0, 600, 300) proximo=(841, 429, 986) juros=173 multas=60 custo_passo=233 g=456 h=99 f=555
+2026-11-16 23:15:25,649 | INSERIDO estado=(841, 429, 986) fronteira=54
+2026-11-16 23:15:25,649 | SUCESSOR acao=(0, 750, 150) proximo=(841, 264, 1187) juros=164 multas=105 custo_passo=269 g=492 h=92 f=584
+2026-11-16 23:15:25,650 | INSERIDO estado=(841, 264, 1187) fronteira=55
+2026-11-16 23:15:25,650 | SUCESSOR acao=(0, 900, 0) proximo=(841, 99, 1343) juros=155 multas=105 custo_passo=260 g=483 h=80 f=563
+2026-11-16 23:15:25,650 | INSERIDO estado=(841, 99, 1343) fronteira=56
+2026-11-16 23:15:25,650 | SUCESSOR acao=(150, 0, 750) proximo=(670, 1139, 518) juros=194 multas=110 custo_passo=304 g=527 h=144 f=671
+2026-11-16 23:15:25,650 | INSERIDO estado=(670, 1139, 518) fronteira=57
+2026-11-16 23:15:25,650 | SUCESSOR acao=(150, 150, 600) proximo=(670, 974, 674) juros=185 multas=110 custo_passo=295 g=518 h=127 f=645
+2026-11-16 23:15:25,650 | INSERIDO estado=(670, 974, 674) fronteira=58
+2026-11-16 23:15:25,650 | SUCESSOR acao=(150, 300, 450) proximo=(670, 759, 830) juros=176 multas=60 custo_passo=236 g=459 h=109 f=568
+2026-11-16 23:15:25,650 | INSERIDO estado=(670, 759, 830) fronteira=59
+2026-11-16 23:15:25,650 | SUCESSOR acao=(150, 450, 300) proximo=(670, 594, 986) juros=167 multas=60 custo_passo=227 g=450 h=99 f=549
+2026-11-16 23:15:25,651 | INSERIDO estado=(670, 594, 986) fronteira=60
+2026-11-16 23:15:25,651 | SUCESSOR acao=(150, 600, 150) proximo=(670, 429, 1187) juros=158 multas=105 custo_passo=263 g=486 h=91 f=577
+2026-11-16 23:15:25,651 | INSERIDO estado=(670, 429, 1187) fronteira=61
+2026-11-16 23:15:25,651 | SUCESSOR acao=(150, 750, 0) proximo=(670, 264, 1343) juros=149 multas=105 custo_passo=254 g=477 h=80 f=557
+2026-11-16 23:15:25,651 | INSERIDO estado=(670, 264, 1343) fronteira=62
+2026-11-16 23:15:25,651 | SUCESSOR acao=(300, 0, 600) proximo=(439, 1139, 674) juros=179 multas=50 custo_passo=229 g=452 h=117 f=569
+2026-11-16 23:15:25,651 | INSERIDO estado=(439, 1139, 674) fronteira=63
+2026-11-16 23:15:25,651 | SUCESSOR acao=(300, 150, 450) proximo=(439, 974, 830) juros=170 multas=50 custo_passo=220 g=443 h=108 f=551
+2026-11-16 23:15:25,651 | INSERIDO estado=(439, 974, 830) fronteira=64
+2026-11-16 23:15:25,652 | SUCESSOR acao=(300, 300, 300) proximo=(439, 759, 986) juros=161 multas=0 custo_passo=161 g=384 h=89 f=473
+2026-11-16 23:15:25,652 | INSERIDO estado=(439, 759, 986) fronteira=65
+2026-11-16 23:15:25,652 | SUCESSOR acao=(300, 450, 150) proximo=(439, 594, 1187) juros=152 multas=45 custo_passo=197 g=420 h=82 f=502
+2026-11-16 23:15:25,652 | INSERIDO estado=(439, 594, 1187) fronteira=66
+2026-11-16 23:15:25,652 | SUCESSOR acao=(300, 600, 0) proximo=(439, 429, 1343) juros=143 multas=45 custo_passo=188 g=411 h=72 f=483
+2026-11-16 23:15:25,652 | INSERIDO estado=(439, 429, 1343) fronteira=67
+2026-11-16 23:15:25,652 | SUCESSOR acao=(450, 0, 450) proximo=(268, 1139, 830) juros=164 multas=50 custo_passo=214 g=437 h=106 f=543
+2026-11-16 23:15:25,652 | INSERIDO estado=(268, 1139, 830) fronteira=68
+2026-11-16 23:15:25,652 | SUCESSOR acao=(450, 150, 300) proximo=(268, 974, 986) juros=155 multas=50 custo_passo=205 g=428 h=96 f=524
+2026-11-16 23:15:25,653 | INSERIDO estado=(268, 974, 986) fronteira=69
+2026-11-16 23:15:25,653 | SUCESSOR acao=(450, 300, 150) proximo=(268, 759, 1187) juros=146 multas=45 custo_passo=191 g=414 h=80 f=494
+2026-11-16 23:15:25,653 | INSERIDO estado=(268, 759, 1187) fronteira=70
+2026-11-16 23:15:25,653 | SUCESSOR acao=(450, 450, 0) proximo=(268, 594, 1343) juros=137 multas=45 custo_passo=182 g=405 h=72 f=477
+2026-11-16 23:15:25,653 | INSERIDO estado=(268, 594, 1343) fronteira=71
+2026-11-16 23:15:25,653 | SUCESSOR acao=(600, 0, 300) proximo=(97, 1139, 986) juros=149 multas=50 custo_passo=199 g=422 h=94 f=516
+2026-11-16 23:15:25,653 | INSERIDO estado=(97, 1139, 986) fronteira=72
+2026-11-16 23:15:25,653 | SUCESSOR acao=(600, 150, 150) proximo=(97, 974, 1187) juros=140 multas=95 custo_passo=235 g=458 h=87 f=545
+2026-11-16 23:15:25,653 | INSERIDO estado=(97, 974, 1187) fronteira=73
+2026-11-16 23:15:25,654 | SUCESSOR acao=(600, 300, 0) proximo=(97, 759, 1343) juros=131 multas=45 custo_passo=176 g=399 h=71 f=470
+2026-11-16 23:15:25,654 | INSERIDO estado=(97, 759, 1343) fronteira=74
+2026-11-16 23:15:25,654 | SUCESSOR acao=(685, 0, 215) proximo=(0, 1139, 1120) juros=141 multas=95 custo_passo=236 g=459 h=91 f=550
+2026-11-16 23:15:25,654 | INSERIDO estado=(0, 1139, 1120) fronteira=75
+2026-11-16 23:15:25,654 | SUCESSOR acao=(685, 150, 65) proximo=(0, 974, 1276) juros=132 multas=95 custo_passo=227 g=450 h=81 f=531
+2026-11-16 23:15:25,654 | INSERIDO estado=(0, 974, 1276) fronteira=76
+2026-11-16 23:15:25,654 | SUCESSOR acao=(685, 215, 0) proximo=(0, 903, 1343) juros=128 multas=95 custo_passo=223 g=446 h=76 f=522
+2026-11-16 23:15:25,654 | INSERIDO estado=(0, 903, 1343) fronteira=77
+2026-11-16 23:15:25,654 | EXPANSA #4 estado=(514, 825, 1605) g=244 h=177 f=421 fronteira=76
+2026-11-16 23:15:25,654 | SUCESSORES estado=(514, 825, 1605) quantidade=26
+2026-11-16 23:15:25,655 | SUCESSOR acao=(0, 0, 900) proximo=(646, 958, 734) juros=184 multas=110 custo_passo=294 g=538 h=127 f=665
+2026-11-16 23:15:25,655 | INSERIDO estado=(646, 958, 734) fronteira=77
+2026-11-16 23:15:25,655 | SUCESSOR acao=(0, 150, 750) proximo=(646, 793, 890) juros=175 multas=110 custo_passo=285 g=529 h=115 f=644
+2026-11-16 23:15:25,655 | INSERIDO estado=(646, 793, 890) fronteira=78
+2026-11-16 23:15:25,655 | SUCESSOR acao=(0, 300, 600) proximo=(646, 578, 1046) juros=166 multas=60 custo_passo=226 g=470 h=97 f=567
+2026-11-16 23:15:25,655 | INSERIDO estado=(646, 578, 1046) fronteira=79
+2026-11-16 23:15:25,655 | SUCESSOR acao=(0, 450, 450) proximo=(646, 413, 1202) juros=157 multas=60 custo_passo=217 g=461 h=87 f=548
+2026-11-16 23:15:25,655 | INSERIDO estado=(646, 413, 1202) fronteira=80
+2026-11-16 23:15:25,655 | SUCESSOR acao=(0, 600, 300) proximo=(646, 248, 1358) juros=148 multas=60 custo_passo=208 g=452 h=76 f=528
+2026-11-16 23:15:25,656 | INSERIDO estado=(646, 248, 1358) fronteira=81
+2026-11-16 23:15:25,656 | SUCESSOR acao=(0, 750, 150) proximo=(646, 83, 1559) juros=139 multas=105 custo_passo=244 g=488 h=78 f=566
+2026-11-16 23:15:25,656 | INSERIDO estado=(646, 83, 1559) fronteira=82
+2026-11-16 23:15:25,656 | SUCESSOR acao=(0, 825, 75) proximo=(646, 0, 1637) juros=134 multas=105 custo_passo=239 g=483 h=78 f=561
+2026-11-16 23:15:25,656 | INSERIDO estado=(646, 0, 1637) fronteira=83
+2026-11-16 23:15:25,656 | SUCESSOR acao=(150, 0, 750) proximo=(475, 958, 890) juros=169 multas=110 custo_passo=279 g=523 h=115 f=638
+2026-11-16 23:15:25,656 | INSERIDO estado=(475, 958, 890) fronteira=84
+2026-11-16 23:15:25,656 | SUCESSOR acao=(150, 150, 600) proximo=(475, 793, 1046) juros=160 multas=110 custo_passo=270 g=514 h=103 f=617
+2026-11-16 23:15:25,656 | INSERIDO estado=(475, 793, 1046) fronteira=85
+2026-11-16 23:15:25,656 | SUCESSOR acao=(150, 300, 450) proximo=(475, 578, 1202) juros=151 multas=60 custo_passo=211 g=455 h=86 f=541
+2026-11-16 23:15:25,656 | INSERIDO estado=(475, 578, 1202) fronteira=86
+2026-11-16 23:15:25,657 | SUCESSOR acao=(150, 450, 300) proximo=(475, 413, 1358) juros=142 multas=60 custo_passo=202 g=446 h=74 f=520
+2026-11-16 23:15:25,657 | INSERIDO estado=(475, 413, 1358) fronteira=87
+2026-11-16 23:15:25,657 | SUCESSOR acao=(150, 600, 150) proximo=(475, 248, 1559) juros=133 multas=105 custo_passo=238 g=482 h=78 f=560
+2026-11-16 23:15:25,657 | INSERIDO estado=(475, 248, 1559) fronteira=88
+2026-11-16 23:15:25,657 | SUCESSOR acao=(150, 750, 0) proximo=(475, 83, 1715) juros=124 multas=105 custo_passo=229 g=473 h=77 f=550
+2026-11-16 23:15:25,657 | INSERIDO estado=(475, 83, 1715) fronteira=89
+2026-11-16 23:15:25,657 | SUCESSOR acao=(300, 0, 600) proximo=(244, 958, 1046) juros=154 multas=50 custo_passo=204 g=448 h=94 f=542
+2026-11-16 23:15:25,657 | INSERIDO estado=(244, 958, 1046) fronteira=90
+2026-11-16 23:15:25,657 | SUCESSOR acao=(300, 150, 450) proximo=(244, 793, 1202) juros=145 multas=50 custo_passo=195 g=439 h=84 f=523
+2026-11-16 23:15:25,657 | INSERIDO estado=(244, 793, 1202) fronteira=91
+2026-11-16 23:15:25,657 | SUCESSOR acao=(300, 300, 300) proximo=(244, 578, 1358) juros=136 multas=0 custo_passo=136 g=380 h=70 f=450
+2026-11-16 23:15:25,657 | INSERIDO estado=(244, 578, 1358) fronteira=92
+2026-11-16 23:15:25,657 | SUCESSOR acao=(300, 450, 150) proximo=(244, 413, 1559) juros=127 multas=45 custo_passo=172 g=416 h=72 f=488
+2026-11-16 23:15:25,658 | INSERIDO estado=(244, 413, 1559) fronteira=93
+2026-11-16 23:15:25,658 | SUCESSOR acao=(300, 600, 0) proximo=(244, 248, 1715) juros=118 multas=45 custo_passo=163 g=407 h=72 f=479
+2026-11-16 23:15:25,658 | INSERIDO estado=(244, 248, 1715) fronteira=94
+2026-11-16 23:15:25,658 | SUCESSOR acao=(450, 0, 450) proximo=(73, 958, 1202) juros=139 multas=50 custo_passo=189 g=433 h=83 f=516
+2026-11-16 23:15:25,658 | INSERIDO estado=(73, 958, 1202) fronteira=95
+2026-11-16 23:15:25,658 | SUCESSOR acao=(450, 150, 300) proximo=(73, 793, 1358) juros=130 multas=50 custo_passo=180 g=424 h=73 f=497
+2026-11-16 23:15:25,658 | INSERIDO estado=(73, 793, 1358) fronteira=96
+2026-11-16 23:15:25,658 | SUCESSOR acao=(450, 300, 150) proximo=(73, 578, 1559) juros=121 multas=45 custo_passo=166 g=410 h=72 f=482
+2026-11-16 23:15:25,658 | INSERIDO estado=(73, 578, 1559) fronteira=97
+2026-11-16 23:15:25,658 | SUCESSOR acao=(450, 450, 0) proximo=(73, 413, 1715) juros=112 multas=45 custo_passo=157 g=401 h=72 f=473
+2026-11-16 23:15:25,658 | INSERIDO estado=(73, 413, 1715) fronteira=98
+2026-11-16 23:15:25,659 | SUCESSOR acao=(514, 0, 386) proximo=(0, 958, 1268) juros=132 multas=50 custo_passo=182 g=426 h=77 f=503
+2026-11-16 23:15:25,659 | INSERIDO estado=(0, 958, 1268) fronteira=99
+2026-11-16 23:15:25,659 | SUCESSOR acao=(514, 150, 236) proximo=(0, 793, 1469) juros=123 multas=95 custo_passo=218 g=462 h=76 f=538
+2026-11-16 23:15:25,659 | INSERIDO estado=(0, 793, 1469) fronteira=100
+2026-11-16 23:15:25,659 | SUCESSOR acao=(514, 300, 86) proximo=(0, 578, 1625) juros=114 multas=45 custo_passo=159 g=403 h=72 f=475
+2026-11-16 23:15:25,659 | INSERIDO estado=(0, 578, 1625) fronteira=101
+2026-11-16 23:15:25,659 | SUCESSOR acao=(514, 386, 0) proximo=(0, 483, 1715) juros=109 multas=45 custo_passo=154 g=398 h=70 f=468
+2026-11-16 23:15:25,659 | INSERIDO estado=(0, 483, 1715) fronteira=102
+2026-11-16 23:15:25,659 | EXPANSA #5 estado=(685, 660, 1605) g=250 h=178 f=428 fronteira=101
+2026-11-16 23:15:25,659 | SUCESSORES estado=(685, 660, 1605) quantidade=27
+2026-11-16 23:15:25,659 | SUCESSOR acao=(0, 0, 900) proximo=(841, 776, 734) juros=191 multas=110 custo_passo=301 g=551 h=129 f=680
+2026-11-16 23:15:25,660 | INSERIDO estado=(841, 776, 734) fronteira=102
+2026-11-16 23:15:25,660 | SUCESSOR acao=(0, 150, 750) proximo=(841, 611, 890) juros=182 multas=110 custo_passo=292 g=542 h=118 f=660
+2026-11-16 23:15:25,660 | INSERIDO estado=(841, 611, 890) fronteira=103
+2026-11-16 23:15:25,660 | SUCESSOR acao=(0, 300, 600) proximo=(841, 396, 1046) juros=173 multas=60 custo_passo=233 g=483 h=99 f=582
+2026-11-16 23:15:25,660 | INSERIDO estado=(841, 396, 1046) fronteira=104
+2026-11-16 23:15:25,660 | SUCESSOR acao=(0, 450, 450) proximo=(841, 231, 1202) juros=164 multas=60 custo_passo=224 g=474 h=89 f=563
+2026-11-16 23:15:25,660 | INSERIDO estado=(841, 231, 1202) fronteira=105
+2026-11-16 23:15:25,660 | SUCESSOR acao=(0, 600, 300) proximo=(841, 66, 1358) juros=155 multas=60 custo_passo=215 g=465 h=77 f=542
+2026-11-16 23:15:25,660 | INSERIDO estado=(841, 66, 1358) fronteira=106
+2026-11-16 23:15:25,660 | SUCESSOR acao=(0, 660, 240) proximo=(841, 0, 1465) juros=151 multas=105 custo_passo=256 g=506 h=80 f=586
+2026-11-16 23:15:25,660 | INSERIDO estado=(841, 0, 1465) fronteira=107
+2026-11-16 23:15:25,660 | SUCESSOR acao=(150, 0, 750) proximo=(670, 776, 890) juros=176 multas=110 custo_passo=286 g=536 h=117 f=653
+2026-11-16 23:15:25,661 | INSERIDO estado=(670, 776, 890) fronteira=108
+2026-11-16 23:15:25,661 | SUCESSOR acao=(150, 150, 600) proximo=(670, 611, 1046) juros=167 multas=110 custo_passo=277 g=527 h=106 f=633
+2026-11-16 23:15:25,661 | INSERIDO estado=(670, 611, 1046) fronteira=109
+2026-11-16 23:15:25,661 | SUCESSOR acao=(150, 300, 450) proximo=(670, 396, 1202) juros=158 multas=60 custo_passo=218 g=468 h=88 f=556
+2026-11-16 23:15:25,661 | INSERIDO estado=(670, 396, 1202) fronteira=110
+2026-11-16 23:15:25,661 | SUCESSOR acao=(150, 450, 300) proximo=(670, 231, 1358) juros=149 multas=60 custo_passo=209 g=459 h=77 f=536
+2026-11-16 23:15:25,661 | INSERIDO estado=(670, 231, 1358) fronteira=111
+2026-11-16 23:15:25,661 | SUCESSOR acao=(150, 600, 150) proximo=(670, 66, 1559) juros=140 multas=105 custo_passo=245 g=495 h=79 f=574
+2026-11-16 23:15:25,661 | INSERIDO estado=(670, 66, 1559) fronteira=112
+2026-11-16 23:15:25,661 | SUCESSOR acao=(150, 660, 90) proximo=(670, 0, 1621) juros=136 multas=105 custo_passo=241 g=491 h=78 f=569
+2026-11-16 23:15:25,662 | INSERIDO estado=(670, 0, 1621) fronteira=113
+2026-11-16 23:15:25,662 | SUCESSOR acao=(300, 0, 600) proximo=(439, 776, 1046) juros=161 multas=50 custo_passo=211 g=461 h=96 f=557
+2026-11-16 23:15:25,662 | INSERIDO estado=(439, 776, 1046) fronteira=114
+2026-11-16 23:15:25,662 | SUCESSOR acao=(300, 150, 450) proximo=(439, 611, 1202) juros=152 multas=50 custo_passo=202 g=452 h=85 f=537
+2026-11-16 23:15:25,662 | INSERIDO estado=(439, 611, 1202) fronteira=115
+2026-11-16 23:15:25,662 | SUCESSOR acao=(300, 300, 300) proximo=(439, 396, 1358) juros=143 multas=0 custo_passo=143 g=393 h=70 f=463
+2026-11-16 23:15:25,662 | INSERIDO estado=(439, 396, 1358) fronteira=116
+2026-11-16 23:15:25,662 | SUCESSOR acao=(300, 450, 150) proximo=(439, 231, 1559) juros=134 multas=45 custo_passo=179 g=429 h=74 f=503
+2026-11-16 23:15:25,662 | INSERIDO estado=(439, 231, 1559) fronteira=117
+2026-11-16 23:15:25,662 | SUCESSOR acao=(300, 600, 0) proximo=(439, 66, 1715) juros=125 multas=45 custo_passo=170 g=420 h=72 f=492
+2026-11-16 23:15:25,662 | INSERIDO estado=(439, 66, 1715) fronteira=118
+2026-11-16 23:15:25,663 | SUCESSOR acao=(450, 0, 450) proximo=(268, 776, 1202) juros=146 multas=50 custo_passo=196 g=446 h=85 f=531
+2026-11-16 23:15:25,663 | INSERIDO estado=(268, 776, 1202) fronteira=119
+2026-11-16 23:15:25,663 | SUCESSOR acao=(450, 150, 300) proximo=(268, 611, 1358) juros=137 multas=50 custo_passo=187 g=437 h=74 f=511
+2026-11-16 23:15:25,663 | INSERIDO estado=(268, 611, 1358) fronteira=120
+2026-11-16 23:15:25,663 | SUCESSOR acao=(450, 300, 150) proximo=(268, 396, 1559) juros=128 multas=45 custo_passo=173 g=423 h=73 f=496
+2026-11-16 23:15:25,663 | INSERIDO estado=(268, 396, 1559) fronteira=121
+2026-11-16 23:15:25,663 | SUCESSOR acao=(450, 450, 0) proximo=(268, 231, 1715) juros=119 multas=45 custo_passo=164 g=414 h=72 f=486
+2026-11-16 23:15:25,663 | INSERIDO estado=(268, 231, 1715) fronteira=122
+2026-11-16 23:15:25,663 | SUCESSOR acao=(600, 0, 300) proximo=(97, 776, 1358) juros=131 multas=50 custo_passo=181 g=431 h=74 f=505
+2026-11-16 23:15:25,663 | INSERIDO estado=(97, 776, 1358) fronteira=123
+2026-11-16 23:15:25,663 | SUCESSOR acao=(600, 150, 150) proximo=(97, 611, 1559) juros=122 multas=95 custo_passo=217 g=467 h=76 f=543
+2026-11-16 23:15:25,664 | INSERIDO estado=(97, 611, 1559) fronteira=124
+2026-11-16 23:15:25,664 | SUCESSOR acao=(600, 300, 0) proximo=(97, 396, 1715) juros=113 multas=45 custo_passo=158 g=408 h=72 f=480
+2026-11-16 23:15:25,664 | INSERIDO estado=(97, 396, 1715) fronteira=125
+2026-11-16 23:15:25,664 | SUCESSOR acao=(685, 0, 215) proximo=(0, 776, 1491) juros=122 multas=95 custo_passo=217 g=467 h=76 f=543
+2026-11-16 23:15:25,664 | INSERIDO estado=(0, 776, 1491) fronteira=126
+2026-11-16 23:15:25,664 | SUCESSOR acao=(685, 150, 65) proximo=(0, 611, 1647) juros=113 multas=95 custo_passo=208 g=458 h=76 f=534
+2026-11-16 23:15:25,664 | INSERIDO estado=(0, 611, 1647) fronteira=127
+2026-11-16 23:15:25,664 | SUCESSOR acao=(685, 215, 0) proximo=(0, 540, 1715) juros=110 multas=95 custo_passo=205 g=455 h=76 f=531
+2026-11-16 23:15:25,664 | INSERIDO estado=(0, 540, 1715) fronteira=128
+2026-11-16 23:15:25,664 | EXPANSA #6 estado=(50, 759, 1358) g=367 h=68 f=435 fronteira=127
+2026-11-16 23:15:25,664 | SUCESSORES estado=(50, 759, 1358) quantidade=14
+2026-11-16 23:15:25,665 | SUCESSOR acao=(0, 0, 900) proximo=(118, 885, 477) juros=103 multas=110 custo_passo=213 g=580 h=31 f=611
+2026-11-16 23:15:25,665 | INSERIDO estado=(118, 885, 477) fronteira=128
+2026-11-16 23:15:25,665 | SUCESSOR acao=(0, 150, 750) proximo=(118, 720, 633) juros=94 multas=110 custo_passo=204 g=571 h=23 f=594
+2026-11-16 23:15:25,665 | INSERIDO estado=(118, 720, 633) fronteira=129
+2026-11-16 23:15:25,665 | SUCESSOR acao=(0, 300, 600) proximo=(118, 505, 789) juros=85 multas=60 custo_passo=145 g=512 h=21 f=533
+2026-11-16 23:15:25,665 | INSERIDO estado=(118, 505, 789) fronteira=130
+2026-11-16 23:15:25,665 | SUCESSOR acao=(0, 450, 450) proximo=(118, 340, 945) juros=76 multas=60 custo_passo=136 g=503 h=21 f=524
+2026-11-16 23:15:25,665 | INSERIDO estado=(118, 340, 945) fronteira=131
+2026-11-16 23:15:25,665 | SUCESSOR acao=(0, 600, 300) proximo=(118, 175, 1101) juros=67 multas=60 custo_passo=127 g=494 h=20 f=514
+2026-11-16 23:15:25,665 | INSERIDO estado=(118, 175, 1101) fronteira=132
+2026-11-16 23:15:25,665 | SUCESSOR acao=(0, 750, 150) proximo=(118, 10, 1302) juros=58 multas=105 custo_passo=163 g=530 h=22 f=552
+2026-11-16 23:15:25,665 | INSERIDO estado=(118, 10, 1302) fronteira=133
+2026-11-16 23:15:25,666 | SUCESSOR acao=(0, 759, 141) proximo=(118, 0, 1311) juros=57 multas=105 custo_passo=162 g=529 h=22 f=551
+2026-11-16 23:15:25,666 | INSERIDO estado=(118, 0, 1311) fronteira=134
+2026-11-16 23:15:25,666 | SUCESSOR acao=(50, 0, 850) proximo=(0, 885, 529) juros=97 multas=50 custo_passo=147 g=514 h=21 f=535
+2026-11-16 23:15:25,666 | INSERIDO estado=(0, 885, 529) fronteira=135
+2026-11-16 23:15:25,666 | SUCESSOR acao=(50, 150, 700) proximo=(0, 720, 685) juros=88 multas=50 custo_passo=138 g=505 h=21 f=526
+2026-11-16 23:15:25,666 | INSERIDO estado=(0, 720, 685) fronteira=136
+2026-11-16 23:15:25,666 | SUCESSOR acao=(50, 300, 550) proximo=(0, 505, 841) juros=79 multas=0 custo_passo=79 g=446 h=18 f=464
+2026-11-16 23:15:25,666 | INSERIDO estado=(0, 505, 841) fronteira=137
+2026-11-16 23:15:25,666 | SUCESSOR acao=(50, 450, 400) proximo=(0, 340, 997) juros=70 multas=0 custo_passo=70 g=437 h=18 f=455
+2026-11-16 23:15:25,666 | INSERIDO estado=(0, 340, 997) fronteira=138
+2026-11-16 23:15:25,666 | SUCESSOR acao=(50, 600, 250) proximo=(0, 175, 1198) juros=61 multas=45 custo_passo=106 g=473 h=19 f=492
+2026-11-16 23:15:25,666 | INSERIDO estado=(0, 175, 1198) fronteira=139
+2026-11-16 23:15:25,667 | SUCESSOR acao=(50, 750, 100) proximo=(0, 10, 1354) juros=52 multas=45 custo_passo=97 g=464 h=19 f=483
+2026-11-16 23:15:25,667 | INSERIDO estado=(0, 10, 1354) fronteira=140
+2026-11-16 23:15:25,667 | SUCESSOR acao=(50, 759, 91) proximo=(0, 0, 1363) juros=51 multas=45 custo_passo=96 g=463 h=19 f=482
+2026-11-16 23:15:25,667 | INSERIDO estado=(0, 0, 1363) fronteira=141
+2026-11-16 23:15:25,667 | EXPANSA #7 estado=(514, 990, 1449) g=253 h=187 f=440 fronteira=140
+2026-11-16 23:15:25,667 | SUCESSORES estado=(514, 990, 1449) quantidade=26
+2026-11-16 23:15:25,667 | SUCESSOR acao=(0, 0, 900) proximo=(646, 1139, 571) juros=193 multas=110 custo_passo=303 g=556 h=144 f=700
+2026-11-16 23:15:25,667 | INSERIDO estado=(646, 1139, 571) fronteira=141
+2026-11-16 23:15:25,667 | SUCESSOR acao=(0, 150, 750) proximo=(646, 974, 727) juros=184 multas=110 custo_passo=294 g=547 h=128 f=675
+2026-11-16 23:15:25,667 | INSERIDO estado=(646, 974, 727) fronteira=142
+2026-11-16 23:15:25,668 | SUCESSOR acao=(0, 300, 600) proximo=(646, 759, 883) juros=175 multas=60 custo_passo=235 g=488 h=110 f=598
+2026-11-16 23:15:25,668 | INSERIDO estado=(646, 759, 883) fronteira=143
+2026-11-16 23:15:25,668 | SUCESSOR acao=(0, 450, 450) proximo=(646, 594, 1039) juros=166 multas=60 custo_passo=226 g=479 h=99 f=578
+2026-11-16 23:15:25,668 | INSERIDO estado=(646, 594, 1039) fronteira=144
+2026-11-16 23:15:25,668 | SUCESSOR acao=(0, 600, 300) proximo=(646, 429, 1195) juros=157 multas=60 custo_passo=217 g=470 h=88 f=558
+2026-11-16 23:15:25,668 | INSERIDO estado=(646, 429, 1195) fronteira=145
+2026-11-16 23:15:25,668 | SUCESSOR acao=(0, 750, 150) proximo=(646, 264, 1396) juros=148 multas=105 custo_passo=253 g=506 h=80 f=586
+2026-11-16 23:15:25,668 | INSERIDO estado=(646, 264, 1396) fronteira=146
+2026-11-16 23:15:25,668 | SUCESSOR acao=(0, 900, 0) proximo=(646, 99, 1552) juros=139 multas=105 custo_passo=244 g=497 h=79 f=576
+2026-11-16 23:15:25,668 | INSERIDO estado=(646, 99, 1552) fronteira=147
+2026-11-16 23:15:25,668 | SUCESSOR acao=(150, 0, 750) proximo=(475, 1139, 727) juros=178 multas=110 custo_passo=288 g=541 h=128 f=669
+2026-11-16 23:15:25,669 | INSERIDO estado=(475, 1139, 727) fronteira=148
+2026-11-16 23:15:25,669 | SUCESSOR acao=(150, 150, 600) proximo=(475, 974, 883) juros=169 multas=110 custo_passo=279 g=532 h=116 f=648
+2026-11-16 23:15:25,669 | INSERIDO estado=(475, 974, 883) fronteira=149
+2026-11-16 23:15:25,669 | SUCESSOR acao=(150, 300, 450) proximo=(475, 759, 1039) juros=160 multas=60 custo_passo=220 g=473 h=98 f=571
+2026-11-16 23:15:25,669 | INSERIDO estado=(475, 759, 1039) fronteira=150
+2026-11-16 23:15:25,669 | SUCESSOR acao=(150, 450, 300) proximo=(475, 594, 1195) juros=151 multas=60 custo_passo=211 g=464 h=87 f=551
+2026-11-16 23:15:25,669 | INSERIDO estado=(475, 594, 1195) fronteira=151
+2026-11-16 23:15:25,669 | SUCESSOR acao=(150, 600, 150) proximo=(475, 429, 1396) juros=142 multas=105 custo_passo=247 g=500 h=80 f=580
+2026-11-16 23:15:25,669 | INSERIDO estado=(475, 429, 1396) fronteira=152
+2026-11-16 23:15:25,669 | SUCESSOR acao=(150, 750, 0) proximo=(475, 264, 1552) juros=133 multas=105 custo_passo=238 g=491 h=78 f=569
+2026-11-16 23:15:25,669 | INSERIDO estado=(475, 264, 1552) fronteira=153
+2026-11-16 23:15:25,670 | SUCESSOR acao=(300, 0, 600) proximo=(244, 1139, 883) juros=163 multas=50 custo_passo=213 g=466 h=108 f=574
+2026-11-16 23:15:25,670 | INSERIDO estado=(244, 1139, 883) fronteira=154
+2026-11-16 23:15:25,670 | SUCESSOR acao=(300, 150, 450) proximo=(244, 974, 1039) juros=154 multas=50 custo_passo=204 g=457 h=96 f=553
+2026-11-16 23:15:25,670 | INSERIDO estado=(244, 974, 1039) fronteira=155
+2026-11-16 23:15:25,670 | SUCESSOR acao=(300, 300, 300) proximo=(244, 759, 1195) juros=145 multas=0 custo_passo=145 g=398 h=78 f=476
+2026-11-16 23:15:25,670 | INSERIDO estado=(244, 759, 1195) fronteira=156
+2026-11-16 23:15:25,670 | SUCESSOR acao=(300, 450, 150) proximo=(244, 594, 1396) juros=136 multas=45 custo_passo=181 g=434 h=74 f=508
+2026-11-16 23:15:25,670 | INSERIDO estado=(244, 594, 1396) fronteira=157
+2026-11-16 23:15:25,670 | SUCESSOR acao=(300, 600, 0) proximo=(244, 429, 1552) juros=127 multas=45 custo_passo=172 g=425 h=73 f=498
+2026-11-16 23:15:25,670 | INSERIDO estado=(244, 429, 1552) fronteira=158
+2026-11-16 23:15:25,670 | SUCESSOR acao=(450, 0, 450) proximo=(73, 1139, 1039) juros=148 multas=50 custo_passo=198 g=451 h=95 f=546
+2026-11-16 23:15:25,671 | INSERIDO estado=(73, 1139, 1039) fronteira=159
+2026-11-16 23:15:25,671 | SUCESSOR acao=(450, 150, 300) proximo=(73, 974, 1195) juros=139 multas=50 custo_passo=189 g=442 h=84 f=526
+2026-11-16 23:15:25,671 | INSERIDO estado=(73, 974, 1195) fronteira=160
+2026-11-16 23:15:25,671 | SUCESSOR acao=(450, 300, 150) proximo=(73, 759, 1396) juros=130 multas=45 custo_passo=175 g=428 h=74 f=502
+2026-11-16 23:15:25,671 | INSERIDO estado=(73, 759, 1396) fronteira=161
+2026-11-16 23:15:25,671 | SUCESSOR acao=(450, 450, 0) proximo=(73, 594, 1552) juros=121 multas=45 custo_passo=166 g=419 h=72 f=491
+2026-11-16 23:15:25,671 | INSERIDO estado=(73, 594, 1552) fronteira=162
+2026-11-16 23:15:25,671 | SUCESSOR acao=(514, 0, 386) proximo=(0, 1139, 1106) juros=142 multas=50 custo_passo=192 g=445 h=90 f=535
+2026-11-16 23:15:25,671 | INSERIDO estado=(0, 1139, 1106) fronteira=163
+2026-11-16 23:15:25,671 | SUCESSOR acao=(514, 150, 236) proximo=(0, 974, 1307) juros=133 multas=95 custo_passo=228 g=481 h=83 f=564
+2026-11-16 23:15:25,671 | INSERIDO estado=(0, 974, 1307) fronteira=164
+2026-11-16 23:15:25,672 | SUCESSOR acao=(514, 300, 86) proximo=(0, 759, 1463) juros=124 multas=45 custo_passo=169 g=422 h=72 f=494
+2026-11-16 23:15:25,672 | INSERIDO estado=(0, 759, 1463) fronteira=165
+2026-11-16 23:15:25,672 | SUCESSOR acao=(514, 386, 0) proximo=(0, 665, 1552) juros=119 multas=45 custo_passo=164 g=417 h=72 f=489
+2026-11-16 23:15:25,672 | INSERIDO estado=(0, 665, 1552) fronteira=166
+2026-11-16 23:15:25,672 | EXPANSA #8 estado=(685, 825, 1449) g=259 h=189 f=448 fronteira=165
+2026-11-16 23:15:25,672 | SUCESSORES estado=(685, 825, 1449) quantidade=28
+2026-11-16 23:15:25,672 | SUCESSOR acao=(0, 0, 900) proximo=(841, 958, 571) juros=201 multas=110 custo_passo=311 g=570 h=146 f=716
+2026-11-16 23:15:25,672 | INSERIDO estado=(841, 958, 571) fronteira=166
+2026-11-16 23:15:25,672 | SUCESSOR acao=(0, 150, 750) proximo=(841, 793, 727) juros=192 multas=110 custo_passo=302 g=561 h=131 f=692
+2026-11-16 23:15:25,672 | INSERIDO estado=(841, 793, 727) fronteira=167
+2026-11-16 23:15:25,673 | SUCESSOR acao=(0, 300, 600) proximo=(841, 578, 883) juros=183 multas=60 custo_passo=243 g=502 h=112 f=614
+2026-11-16 23:15:25,673 | INSERIDO estado=(841, 578, 883) fronteira=168
+2026-11-16 23:15:25,673 | SUCESSOR acao=(0, 450, 450) proximo=(841, 413, 1039) juros=174 multas=60 custo_passo=234 g=493 h=101 f=594
+2026-11-16 23:15:25,673 | INSERIDO estado=(841, 413, 1039) fronteira=169
+2026-11-16 23:15:25,673 | SUCESSOR acao=(0, 600, 300) proximo=(841, 248, 1195) juros=165 multas=60 custo_passo=225 g=484 h=90 f=574
+2026-11-16 23:15:25,673 | INSERIDO estado=(841, 248, 1195) fronteira=170
+2026-11-16 23:15:25,673 | SUCESSOR acao=(0, 750, 150) proximo=(841, 83, 1396) juros=156 multas=105 custo_passo=261 g=520 h=83 f=603
+2026-11-16 23:15:25,673 | INSERIDO estado=(841, 83, 1396) fronteira=171
+2026-11-16 23:15:25,673 | SUCESSOR acao=(0, 825, 75) proximo=(841, 0, 1474) juros=151 multas=105 custo_passo=256 g=515 h=80 f=595
+2026-11-16 23:15:25,673 | INSERIDO estado=(841, 0, 1474) fronteira=172
+2026-11-16 23:15:25,673 | SUCESSOR acao=(150, 0, 750) proximo=(670, 958, 727) juros=186 multas=110 custo_passo=296 g=555 h=130 f=685
+2026-11-16 23:15:25,674 | INSERIDO estado=(670, 958, 727) fronteira=173
+2026-11-16 23:15:25,674 | SUCESSOR acao=(150, 150, 600) proximo=(670, 793, 883) juros=177 multas=110 custo_passo=287 g=546 h=119 f=665
+2026-11-16 23:15:25,674 | INSERIDO estado=(670, 793, 883) fronteira=174
+2026-11-16 23:15:25,674 | SUCESSOR acao=(150, 300, 450) proximo=(670, 578, 1039) juros=168 multas=60 custo_passo=228 g=487 h=100 f=587
+2026-11-16 23:15:25,674 | INSERIDO estado=(670, 578, 1039) fronteira=175
+2026-11-16 23:15:25,674 | SUCESSOR acao=(150, 450, 300) proximo=(670, 413, 1195) juros=159 multas=60 custo_passo=219 g=478 h=89 f=567
+2026-11-16 23:15:25,674 | INSERIDO estado=(670, 413, 1195) fronteira=176
+2026-11-16 23:15:25,674 | SUCESSOR acao=(150, 600, 150) proximo=(670, 248, 1396) juros=150 multas=105 custo_passo=255 g=514 h=81 f=595
+2026-11-16 23:15:25,674 | INSERIDO estado=(670, 248, 1396) fronteira=177
+2026-11-16 23:15:25,674 | SUCESSOR acao=(150, 750, 0) proximo=(670, 83, 1552) juros=141 multas=105 custo_passo=246 g=505 h=80 f=585
+2026-11-16 23:15:25,674 | INSERIDO estado=(670, 83, 1552) fronteira=178
+2026-11-16 23:15:25,675 | SUCESSOR acao=(300, 0, 600) proximo=(439, 958, 883) juros=171 multas=50 custo_passo=221 g=480 h=109 f=589
+2026-11-16 23:15:25,675 | INSERIDO estado=(439, 958, 883) fronteira=179
+2026-11-16 23:15:25,675 | SUCESSOR acao=(300, 150, 450) proximo=(439, 793, 1039) juros=162 multas=50 custo_passo=212 g=471 h=98 f=569
+2026-11-16 23:15:25,675 | INSERIDO estado=(439, 793, 1039) fronteira=180
+2026-11-16 23:15:25,675 | SUCESSOR acao=(300, 300, 300) proximo=(439, 578, 1195) juros=153 multas=0 custo_passo=153 g=412 h=79 f=491
+2026-11-16 23:15:25,675 | INSERIDO estado=(439, 578, 1195) fronteira=181
+2026-11-16 23:15:25,675 | SUCESSOR acao=(300, 450, 150) proximo=(439, 413, 1396) juros=144 multas=45 custo_passo=189 g=448 h=75 f=523
+2026-11-16 23:15:25,675 | INSERIDO estado=(439, 413, 1396) fronteira=182
+2026-11-16 23:15:25,675 | SUCESSOR acao=(300, 600, 0) proximo=(439, 248, 1552) juros=135 multas=45 custo_passo=180 g=439 h=74 f=513
+2026-11-16 23:15:25,675 | INSERIDO estado=(439, 248, 1552) fronteira=183
+2026-11-16 23:15:25,675 | SUCESSOR acao=(450, 0, 450) proximo=(268, 958, 1039) juros=156 multas=50 custo_passo=206 g=465 h=97 f=562
+2026-11-16 23:15:25,675 | INSERIDO estado=(268, 958, 1039) fronteira=184
+2026-11-16 23:15:25,676 | SUCESSOR acao=(450, 150, 300) proximo=(268, 793, 1195) juros=147 multas=50 custo_passo=197 g=456 h=86 f=542
+2026-11-16 23:15:25,676 | INSERIDO estado=(268, 793, 1195) fronteira=185
+2026-11-16 23:15:25,676 | SUCESSOR acao=(450, 300, 150) proximo=(268, 578, 1396) juros=138 multas=45 custo_passo=183 g=442 h=74 f=516
+2026-11-16 23:15:25,676 | INSERIDO estado=(268, 578, 1396) fronteira=186
+2026-11-16 23:15:25,676 | SUCESSOR acao=(450, 450, 0) proximo=(268, 413, 1552) juros=129 multas=45 custo_passo=174 g=433 h=74 f=507
+2026-11-16 23:15:25,676 | INSERIDO estado=(268, 413, 1552) fronteira=187
+2026-11-16 23:15:25,676 | SUCESSOR acao=(600, 0, 300) proximo=(97, 958, 1195) juros=141 multas=50 custo_passo=191 g=450 h=85 f=535
+2026-11-16 23:15:25,676 | INSERIDO estado=(97, 958, 1195) fronteira=188
+2026-11-16 23:15:25,676 | SUCESSOR acao=(600, 150, 150) proximo=(97, 793, 1396) juros=132 multas=95 custo_passo=227 g=486 h=78 f=564
+2026-11-16 23:15:25,676 | INSERIDO estado=(97, 793, 1396) fronteira=189
+2026-11-16 23:15:25,676 | SUCESSOR acao=(600, 300, 0) proximo=(97, 578, 1552) juros=123 multas=45 custo_passo=168 g=427 h=74 f=501
+2026-11-16 23:15:25,677 | INSERIDO estado=(97, 578, 1552) fronteira=190
+2026-11-16 23:15:25,677 | SUCESSOR acao=(685, 0, 215) proximo=(0, 958, 1329) juros=133 multas=95 custo_passo=228 g=487 h=82 f=569
+2026-11-16 23:15:25,677 | INSERIDO estado=(0, 958, 1329) fronteira=191
+2026-11-16 23:15:25,677 | SUCESSOR acao=(685, 150, 65) proximo=(0, 793, 1485) juros=124 multas=95 custo_passo=219 g=478 h=78 f=556
+2026-11-16 23:15:25,677 | INSERIDO estado=(0, 793, 1485) fronteira=192
+2026-11-16 23:15:25,677 | SUCESSOR acao=(685, 215, 0) proximo=(0, 721, 1552) juros=119 multas=95 custo_passo=214 g=473 h=77 f=550
+2026-11-16 23:15:25,677 | INSERIDO estado=(0, 721, 1552) fronteira=193
+2026-11-16 23:15:25,677 | EXPANSA #9 estado=(244, 578, 1358) g=380 h=70 f=450 fronteira=192
+2026-11-16 23:15:25,677 | SUCESSORES estado=(244, 578, 1358) quantidade=15
+2026-11-16 23:15:25,677 | SUCESSOR acao=(0, 0, 900) proximo=(339, 686, 477) juros=112 multas=110 custo_passo=222 g=602 h=33 f=635
+2026-11-16 23:15:25,677 | INSERIDO estado=(339, 686, 477) fronteira=193
+2026-11-16 23:15:25,678 | SUCESSOR acao=(0, 150, 750) proximo=(339, 521, 633) juros=103 multas=110 custo_passo=213 g=593 h=24 f=617
+2026-11-16 23:15:25,678 | INSERIDO estado=(339, 521, 633) fronteira=194
+2026-11-16 23:15:25,678 | SUCESSOR acao=(0, 300, 600) proximo=(339, 306, 789) juros=94 multas=60 custo_passo=154 g=534 h=22 f=556
+2026-11-16 23:15:25,678 | INSERIDO estado=(339, 306, 789) fronteira=195
+2026-11-16 23:15:25,678 | SUCESSOR acao=(0, 450, 450) proximo=(339, 141, 945) juros=85 multas=60 custo_passo=145 g=525 h=21 f=546
+2026-11-16 23:15:25,678 | INSERIDO estado=(339, 141, 945) fronteira=196
+2026-11-16 23:15:25,678 | SUCESSOR acao=(0, 578, 322) proximo=(339, 0, 1078) juros=77 multas=60 custo_passo=137 g=517 h=21 f=538
+2026-11-16 23:15:25,678 | INSERIDO estado=(339, 0, 1078) fronteira=197
+2026-11-16 23:15:25,678 | SUCESSOR acao=(150, 0, 750) proximo=(168, 686, 633) juros=97 multas=110 custo_passo=207 g=587 h=24 f=611
+2026-11-16 23:15:25,678 | INSERIDO estado=(168, 686, 633) fronteira=198
+2026-11-16 23:15:25,678 | SUCESSOR acao=(150, 150, 600) proximo=(168, 521, 789) juros=88 multas=110 custo_passo=198 g=578 h=24 f=602
+2026-11-16 23:15:25,678 | INSERIDO estado=(168, 521, 789) fronteira=199
+2026-11-16 23:15:25,679 | SUCESSOR acao=(150, 300, 450) proximo=(168, 306, 945) juros=79 multas=60 custo_passo=139 g=519 h=21 f=540
+2026-11-16 23:15:25,679 | INSERIDO estado=(168, 306, 945) fronteira=200
+2026-11-16 23:15:25,679 | SUCESSOR acao=(150, 450, 300) proximo=(168, 141, 1101) juros=70 multas=60 custo_passo=130 g=510 h=21 f=531
+2026-11-16 23:15:25,679 | INSERIDO estado=(168, 141, 1101) fronteira=201
+2026-11-16 23:15:25,679 | SUCESSOR acao=(150, 578, 172) proximo=(168, 0, 1279) juros=62 multas=105 custo_passo=167 g=547 h=22 f=569
+2026-11-16 23:15:25,679 | INSERIDO estado=(168, 0, 1279) fronteira=202
+2026-11-16 23:15:25,679 | SUCESSOR acao=(244, 0, 656) proximo=(0, 686, 731) juros=87 multas=50 custo_passo=137 g=517 h=21 f=538
+2026-11-16 23:15:25,679 | INSERIDO estado=(0, 686, 731) fronteira=203
+2026-11-16 23:15:25,679 | SUCESSOR acao=(244, 150, 506) proximo=(0, 521, 887) juros=78 multas=50 custo_passo=128 g=508 h=21 f=529
+2026-11-16 23:15:25,679 | INSERIDO estado=(0, 521, 887) fronteira=204
+2026-11-16 23:15:25,679 | SUCESSOR acao=(244, 300, 356) proximo=(0, 306, 1043) juros=69 multas=0 custo_passo=69 g=449 h=18 f=467
+2026-11-16 23:15:25,679 | INSERIDO estado=(0, 306, 1043) fronteira=205
+2026-11-16 23:15:25,680 | SUCESSOR acao=(244, 450, 206) proximo=(0, 141, 1244) juros=60 multas=45 custo_passo=105 g=485 h=20 f=505
+2026-11-16 23:15:25,680 | INSERIDO estado=(0, 141, 1244) fronteira=206
+2026-11-16 23:15:25,680 | SUCESSOR acao=(244, 578, 78) proximo=(0, 0, 1377) juros=52 multas=45 custo_passo=97 g=477 h=20 f=497
+2026-11-16 23:15:25,680 | INSERIDO estado=(0, 0, 1377) fronteira=207
+2026-11-16 23:15:25,680 | EXPANSA #10 estado=(0, 340, 997) g=437 h=18 f=455 fronteira=206
+2026-11-16 23:15:25,680 | SUCESSORES estado=(0, 340, 997) quantidade=4
+2026-11-16 23:15:25,680 | SUCESSOR acao=(0, 0, 900) proximo=(0, 424, 101) juros=38 multas=50 custo_passo=88 g=525 h=0 f=525
+2026-11-16 23:15:25,680 | INSERIDO estado=(0, 424, 101) fronteira=207
+2026-11-16 23:15:25,680 | SUCESSOR acao=(0, 150, 750) proximo=(0, 259, 257) juros=29 multas=50 custo_passo=79 g=516 h=0 f=516
+2026-11-16 23:15:25,680 | INSERIDO estado=(0, 259, 257) fronteira=208
+2026-11-16 23:15:25,680 | SUCESSOR acao=(0, 300, 600) proximo=(0, 44, 413) juros=20 multas=0 custo_passo=20 g=457 h=0 f=457
+2026-11-16 23:15:25,680 | INSERIDO estado=(0, 44, 413) fronteira=209
+2026-11-16 23:15:25,680 | SUCESSOR acao=(0, 340, 560) proximo=(0, 0, 455) juros=18 multas=0 custo_passo=18 g=455 h=0 f=455
+2026-11-16 23:15:25,681 | INSERIDO estado=(0, 0, 455) fronteira=210
+2026-11-16 23:15:25,681 | EXPANSA #11 estado=(0, 0, 455) g=455 h=0 f=455 fronteira=209
+2026-11-16 23:15:25,681 | SUCESSORES estado=(0, 0, 455) quantidade=1
+2026-11-16 23:15:25,681 | SUCESSOR acao=(0, 0, 455) proximo=(0, 0, 0) juros=0 multas=0 custo_passo=0 g=455 h=0 f=455
+2026-11-16 23:15:25,681 | INSERIDO estado=(0, 0, 0) fronteira=210
+2026-11-16 23:15:25,681 | EXPANSA #12 estado=(0, 0, 0) g=455 h=0 f=455 fronteira=209
+2026-11-16 23:15:25,681 | OBJETIVO encontrado custo=455 meses=5

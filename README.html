@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relatório</title>
+    <style>
+        :root {
+            --cor-fundo: #ffffff;
+            --cor-fundo-fim: #f0fdf4;
+            --cor-texto: #1f2937;
+            --cor-titulo: #166534;
+            --cor-destaque: #16a34a;
+            --cor-borda: #bbf7d0;
+            --cor-suave: #f0fdf4;
+        }
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background: linear-gradient(135deg, var(--cor-fundo) 0%, var(--cor-fundo-fim) 100%);
+            background-attachment: fixed;
+            color: var(--cor-texto);
+            line-height: 1.6;
+            margin: 0;
+            padding: 40px 20px;
+            display: flex;
+            justify-content: center;
+        }
+        .relatorio-container {
+            background-color: #ffffff;
+            width: 100%;
+            max-width: 850px;
+            padding: 50px 70px;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+        h1, h2, h3, h4 {
+            color: var(--cor-titulo);
+            margin-top: 1.5em;
+            margin-bottom: 0.5em;
+        }
+        h1 {
+            font-size: 2.5em;
+            border-bottom: 3px solid var(--cor-destaque);
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+        h2 {
+            font-size: 1.8em;
+            border-bottom: 1px solid var(--cor-borda);
+            padding-bottom: 8px;
+        }
+        
+        /* --- ESTILIZAÇÃO DO ÍNDICE (TOC) --- */
+        .toc {
+            background-color: var(--cor-suave);
+            border: 1px solid var(--cor-borda);
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0 30px 0;
+            box-shadow: inset 0 2px 4px rgba(0,0,0,0.02);
+        }
+        .toc .toctitle {
+            font-weight: bold;
+            font-size: 1.2em;
+            color: var(--cor-titulo);
+            margin-top: 0;
+            margin-bottom: 10px;
+        }
+        .toc ul {
+            list-style-type: none;
+            padding-left: 20px;
+            margin: 0;
+        }
+        .toc > ul {
+            padding-left: 0;
+        }
+        .toc li {
+            margin-bottom: 8px;
+        }
+        .toc a {
+            text-decoration: none;
+            color: var(--cor-destaque);
+            transition: color 0.2s;
+        }
+        .toc a:hover {
+            color: #15803d;
+            text-decoration: underline;
+        }
+        /* ----------------------------------- */
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0;
+            font-size: 0.95em;
+        }
+        th, td {
+            padding: 12px 15px;
+            border: 1px solid var(--cor-borda);
+            text-align: left;
+        }
+        th {
+            background-color: #dcfce7;
+            color: var(--cor-titulo);
+            font-weight: 600;
+        }
+        tr:nth-child(even) {
+            background-color: #f7fef9;
+        }
+        blockquote {
+            border-left: 4px solid var(--cor-destaque);
+            background-color: var(--cor-suave);
+            margin: 20px 0;
+            padding: 15px 20px;
+            font-style: italic;
+        }
+        code {
+            background-color: #dcfce7;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 0.9em;
+        }
+        pre code {
+            display: block;
+            padding: 15px;
+            overflow-x: auto;
+            background-color: #14532d;
+            color: #f0fdf4;
+        }
+        img {
+            width: 100%;
+            height: 400px;
+            object-fit: fill;
+            display: block;
+            margin: 20px 0;
+            border-radius: 8px;
+            border: 1px solid var(--cor-borda);
+        }
+        @media (max-width: 600px) {
+            .relatorio-container {
+                padding: 30px 20px;
+            }
+            img {
+                height: 250px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="relatorio-container">
+        <h1 id="trabalho-i-estrategias-de-busca-cega-e-informada">Trabalho I — Estratégias de Busca Cega e Informada</h1>
+<p><strong>Curso:</strong> Ciência de Dados e Inteligência Artificial<br />
+<strong>Disciplina:</strong> 2COP015 — Inteligência Artificial<br />
+<strong>Universidade:</strong> Universidade Estadual de Londrina (UEL)<br />
+<strong>Aluno:</strong> Kauã Felipe Martins<br />
+<strong>Problema:</strong> Otimização da quitação de múltiplas dívidas</p>
+<h2 id="1-visao-geral">1. Visão geral</h2>
+<p>O problema representa uma pessoa que precisa quitar várias dívidas dispondo de
+um orçamento mensal fixo. Cada dívida possui saldo, taxa de juros mensal,
+parcela mínima e multa por atraso. O objetivo é encontrar a sequência de
+pagamentos que quite todas as dívidas com o menor custo acumulado de juros e
+multas.</p>
+<p>O problema é relevante porque duas estratégias financeiras comuns não são
+necessariamente ótimas neste cenário:</p>
+<ol>
+<li><strong>Avalanche:</strong> priorizar a dívida com a maior taxa de juros.</li>
+<li><strong>Bola de neve:</strong> priorizar a dívida com o menor saldo.</li>
+</ol>
+<p>Quando existem parcelas mínimas e multas, concentrar todo o pagamento na maior
+taxa pode gerar multas nas demais dívidas. Por outro lado, pagar somente os
+mínimos pode prolongar a incidência de juros. A busca considera todas as
+alocações válidas de um orçamento mensal discretizado e encontra o plano de
+menor custo.</p>
+<h2 id="2-modelagem-formal">2. Modelagem formal</h2>
+<p>Para <code>k</code> dívidas, cada estado é uma tupla com os saldos atuais:</p>
+<pre><code class="language-text">s = (b1, b2, ..., bk)
+</code></pre>
+<p>O estado inicial contém os saldos informados no JSON e o objetivo é:</p>
+<pre><code class="language-text">s_goal = (0, 0, ..., 0)
+</code></pre>
+<p>Em cada mês, uma ação é um vetor de pagamentos
+<code>a = (a1, a2, ..., ak)</code> que respeita:</p>
+<pre><code class="language-text">0 &lt;= ai &lt;= bi
+sum(ai) = min(orçamento mensal, saldo total restante)
+</code></pre>
+<p>Os pagamentos normalmente são gerados em múltiplos do campo <code>passo</code>, mas a
+quitação exata de uma dívida também é permitida.</p>
+<p>Para cada dívida ainda ativa, a transição calcula:</p>
+<ol>
+<li><strong>Multa:</strong> aplicada quando o pagamento é menor que a parcela mínima exigida;</li>
+<li><strong>Saldo remanescente:</strong> <code>bi - ai</code>;</li>
+<li><strong>Juros:</strong> <code>ceil(saldo remanescente * taxa)</code>;</li>
+<li><strong>Novo saldo:</strong> saldo remanescente + juros + multa.</li>
+</ol>
+<p>O custo da transição é:</p>
+<pre><code class="language-text">c(s, a, s') = juros do mês + multas do mês
+</code></pre>
+<p>O principal das dívidas é fixo. Portanto, minimizar a soma dos custos das
+transições equivale a minimizar o custo adicional de juros e multas até a
+quitação.</p>
+<h2 id="3-estrategias-implementadas">3. Estratégias implementadas</h2>
+<h3 id="31-busca-de-custo-uniforme-ucs">3.1 Busca de Custo Uniforme (UCS)</h3>
+<p>A UCS é uma busca cega que prioriza o estado com menor custo acumulado
+<code>g(n)</code>. Ela não utiliza conhecimento específico sobre as taxas ou sobre a
+estrutura do problema. Como os custos das ações são diferentes, a UCS é mais
+adequada que uma busca em largura, que minimizaria apenas a quantidade de
+meses.</p>
+<p>A UCS serve como referência de custo ótimo para avaliar o ganho da busca
+informada.</p>
+<h3 id="32-a">3.2 A*</h3>
+<p>O A* prioriza os estados pela função:</p>
+<pre><code class="language-text">f(n) = g(n) + h(n)
+</code></pre>
+<p>onde:</p>
+<ul>
+<li><code>g(n)</code> é o custo de juros e multas já acumulado;</li>
+<li><code>h(n)</code> é uma estimativa do custo restante até a quitação;</li>
+<li><code>f(n)</code> é a prioridade usada na fila.</li>
+</ul>
+<h3 id="33-heuristica-avalanche-relaxada">3.3 Heurística Avalanche Relaxada</h3>
+<p>A heurística simula uma versão relaxada do problema:</p>
+<ul>
+<li>multas e parcelas mínimas são removidas;</li>
+<li>o orçamento é direcionado primeiro para as dívidas com maior taxa;</li>
+<li>as dívidas são processadas em ordem decrescente de juros.</li>
+</ul>
+<p>Essa relaxação remove restrições e penalidades do problema real. Assim, o
+custo estimado não supera o custo ótimo real, caracterizando uma heurística
+admissível. A heurística orienta o A* para estados promissores sem alterar a
+solução ótima encontrada.</p>
+<h2 id="4-organizacao-dos-arquivos">4. Organização dos arquivos</h2>
+<ul>
+<li><a href="./quitacao_dividas.py"><code>quitacao_dividas.py</code></a>: ponto de entrada, impressão
+  sequencial e geração do relatório;</li>
+<li><a href="./modelos.py"><code>modelos.py</code></a>: classes <code>Debt</code>, <code>SearchResult</code> e
+  <code>DebtPayoffProblem</code>;</li>
+<li><a href="./busca.py"><code>busca.py</code></a>: implementação da UCS e do A*;</li>
+<li><a href="./io_utils.py"><code>io_utils.py</code></a>: leitura do JSON, configuração de logs e
+  impressão do plano;</li>
+<li><a href="./casos_testes.json"><code>casos_testes.json</code></a>: entrada dos casos;</li>
+<li><a href="./relatorio.txt"><code>relatorio.txt</code></a>: saída textual completa da última execução.</li>
+</ul>
+<h2 id="5-como-executar">5. Como executar</h2>
+<p>É necessário Python 3.8 ou superior. O projeto usa somente a biblioteca
+padrão do Python.</p>
+<p>No terminal, entre na pasta <code>Dívidas</code> e execute:</p>
+<pre><code class="language-bash">python3 quitacao_dividas.py
+</code></pre>
+<p>No Windows, o comando equivalente normalmente é:</p>
+<pre><code class="language-bash">python quitacao_dividas.py
+</code></pre>
+<p>Durante o processamento, os resultados são exibidos sequencialmente no
+console. A mesma saída é gravada imediatamente em
+<a href="./relatorio.txt"><code>relatorio.txt</code></a>, que é sobrescrito a cada execução.</p>
+<p>Para cada caso e algoritmo, também é criado um log detalhado:</p>
+<pre><code class="language-text">log-ucs-&lt;nome-do-caso&gt;.txt
+log-astar-&lt;nome-do-caso&gt;.txt
+</code></pre>
+<p>Os logs registram início e fim da busca, estados expandidos, ações geradas,
+custos <code>g(n)</code>, heurísticas <code>h(n)</code>, prioridades <code>f(n)</code>, inserções na fronteira
+e podas por custo.</p>
+<h2 id="6-como-alterar-os-testes-pelo-json">6. Como alterar os testes pelo JSON</h2>
+<p>Os casos são definidos no arquivo
+<a href="./casos_testes.json"><code>casos_testes.json</code></a>. O objeto principal possui a chave
+<code>casos</code>, que contém uma lista de problemas:</p>
+<pre><code class="language-json">{
+  &quot;casos&quot;: [
+    {
+      &quot;nome&quot;: &quot;Caso personalizado&quot;,
+      &quot;orcamento_mensal&quot;: 1000,
+      &quot;passo&quot;: 100,
+      &quot;dividas&quot;: [
+        {
+          &quot;name&quot;: &quot;Cartao&quot;,
+          &quot;initial_balance&quot;: 2000,
+          &quot;monthly_rate&quot;: 0.15,
+          &quot;min_payment&quot;: 200,
+          &quot;late_fee&quot;: 50
+        }
+      ]
+    }
+  ]
+}
+</code></pre>
+<h3 id="campos-do-caso">Campos do caso</h3>
+<ul>
+<li><code>nome</code>: identificação exibida no relatório e usada no nome dos logs;</li>
+<li><code>orcamento_mensal</code>: valor máximo disponível para pagamentos a cada mês;</li>
+<li><code>passo</code>: granularidade dos pagamentos gerados;</li>
+<li><code>dividas</code>: lista de dívidas do caso.</li>
+</ul>
+<h3 id="campos-de-cada-divida">Campos de cada dívida</h3>
+<ul>
+<li><code>name</code>: nome da dívida;</li>
+<li><code>initial_balance</code>: saldo inicial inteiro;</li>
+<li><code>monthly_rate</code>: taxa mensal em formato decimal (<code>0.15</code> representa 15%);</li>
+<li><code>min_payment</code>: parcela mínima exigida;</li>
+<li><code>late_fee</code>: multa fixa por não atingir a parcela mínima.</li>
+</ul>
+<p>É possível adicionar, remover ou alterar casos sem modificar o código Python.
+Depois de salvar o JSON, basta executar novamente o programa. Valores maiores,
+mais dívidas ou passos menores aumentam a quantidade de estados e podem tornar
+a UCS significativamente mais demorada.</p>
+<h2 id="7-resultados-obtidos">7. Resultados obtidos</h2>
+<p>Os resultados abaixo foram observados no
+<a href="./relatorio.txt"><code>relatorio.txt</code></a>. Os tempos e o pico de memória dependem do
+hardware e da execução, mas os custos e as contagens de estados representam
+os casos avaliados.</p>
+<table>
+<thead>
+<tr>
+<th>Caso</th>
+<th>Estratégia</th>
+<th style="text-align: right;">Custo</th>
+<th style="text-align: right;">Meses</th>
+<th style="text-align: right;">Expandidos</th>
+<th style="text-align: right;">Gerados</th>
+<th style="text-align: right;">Fronteira máxima</th>
+<th style="text-align: right;">Tempo (ms)</th>
+<th style="text-align: right;">Memória (KB)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Caso 1</td>
+<td>UCS</td>
+<td style="text-align: right;">R$ 73</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">17</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">2,05</td>
+<td style="text-align: right;">16,16</td>
+</tr>
+<tr>
+<td>Caso 1</td>
+<td>A*</td>
+<td style="text-align: right;">R$ 73</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">1,44</td>
+<td style="text-align: right;">7,76</td>
+</tr>
+<tr>
+<td>Caso 2</td>
+<td>UCS</td>
+<td style="text-align: right;">R$ 455</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">136</td>
+<td style="text-align: right;">1.940</td>
+<td style="text-align: right;">1.796</td>
+<td style="text-align: right;">259,78</td>
+<td style="text-align: right;">1.203,09</td>
+</tr>
+<tr>
+<td>Caso 2</td>
+<td>A*</td>
+<td style="text-align: right;">R$ 455</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">221</td>
+<td style="text-align: right;">210</td>
+<td style="text-align: right;">42,16</td>
+<td style="text-align: right;">72,25</td>
+</tr>
+<tr>
+<td>Caso 3</td>
+<td>UCS</td>
+<td style="text-align: right;">R$ 957</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">5.122</td>
+<td style="text-align: right;">235.925</td>
+<td style="text-align: right;">228.298</td>
+<td style="text-align: right;">30.343,55</td>
+<td style="text-align: right;">160.886,78</td>
+</tr>
+<tr>
+<td>Caso 3</td>
+<td>A*</td>
+<td style="text-align: right;">R$ 957</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">74</td>
+<td style="text-align: right;">3.175</td>
+<td style="text-align: right;">3.086</td>
+<td style="text-align: right;">454,53</td>
+<td style="text-align: right;">1.846,89</td>
+</tr>
+</tbody>
+</table>
+<p>As duas estratégias encontraram o mesmo custo ótimo em todos os casos:
+R$ 73, R$ 455 e R$ 957. Isso confirma que o A* preservou a qualidade da
+solução encontrada pela UCS.</p>
+<h2 id="8-analise-e-conclusao">8. Análise e conclusão</h2>
+<p>Os resultados demonstram a vantagem prática da busca informada. No caso
+complexo, por exemplo, a UCS expandiu 5.122 estados e manteve uma fronteira
+máxima de 228.298 estados, enquanto o A* expandiu apenas 74 estados e atingiu
+uma fronteira máxima de 3.086 estados. O tempo caiu de aproximadamente
+30,3 segundos para 0,45 segundo e o pico de memória foi reduzido de cerca de
+160,9 MB para 1,8 MB.</p>
+<p>Portanto, o A* foi <strong>bem mais rápido e eficiente</strong>, com custo computacional
+menor, porque a heurística Avalanche Relaxada reduz a exploração de caminhos
+pouco promissores. Ao mesmo tempo, ele manteve o mesmo custo financeiro ótimo
+da UCS. O relatório detalha os planos mensais encontrados, enquanto os logs
+permitem acompanhar tecnicamente a expansão da fronteira e a influência dos
+valores heurísticos em cada busca.</p>
+<blockquote>
+<p>Obs.: O tempo e memória elevados se deram devido ao fato do código salvar logs e o relatório final em arquivos, porém, em testes nas quais não salvavam, observa-se o mesmo desempenho superior do A*.</p>
+</blockquote>
+    </div>
+</body>
+</html>

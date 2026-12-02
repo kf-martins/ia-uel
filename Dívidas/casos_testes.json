@@ -1,0 +1,34 @@
+{
+  "casos": [
+    {
+      "nome": "Caso 1: Moderado (2 Dividas)",
+      "orcamento_mensal": 600,
+      "passo": 100,
+      "dividas": [
+        {"name": "Cartao de Credito", "initial_balance": 600, "monthly_rate": 0.15, "min_payment": 150, "late_fee": 50},
+        {"name": "Emprestimo Pessoal", "initial_balance": 800, "monthly_rate": 0.05, "min_payment": 200, "late_fee": 40}
+      ]
+    },
+    {
+      "nome": "Caso 2: Intermediario (3 Dividas)",
+      "orcamento_mensal": 900,
+      "passo": 150,
+      "dividas": [
+        {"name": "Rotativo Cartao", "initial_balance": 900, "monthly_rate": 0.14, "min_payment": 200, "late_fee": 60},
+        {"name": "Cheque Especial", "initial_balance": 1200, "monthly_rate": 0.10, "min_payment": 250, "late_fee": 50},
+        {"name": "Credito Direto (CDC)", "initial_balance": 1500, "monthly_rate": 0.04, "min_payment": 300, "late_fee": 45}
+      ]
+    },
+    {
+      "nome": "Caso 3: Complexo (4 Dividas)",
+      "orcamento_mensal": 1200,
+      "passo": 200,
+      "dividas": [
+        {"name": "Cartao Loja", "initial_balance": 800, "monthly_rate": 0.16, "min_payment": 200, "late_fee": 70},
+        {"name": "Cartao Banco", "initial_balance": 1400, "monthly_rate": 0.12, "min_payment": 250, "late_fee": 60},
+        {"name": "Cheque Especial", "initial_balance": 1800, "monthly_rate": 0.08, "min_payment": 300, "late_fee": 50},
+        {"name": "Emprestimo Consignado", "initial_balance": 2000, "monthly_rate": 0.03, "min_payment": 350, "late_fee": 40}
+      ]
+    }
+  ]
+}
